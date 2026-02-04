@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSVFileGenerator", "CSVFileGenerator.csproj", "{E3387F0F-4865-46B5-B25D-C6E2A53DBCBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E3387F0F-4865-46B5-B25D-C6E2A53DBCBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3387F0F-4865-46B5-B25D-C6E2A53DBCBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3387F0F-4865-46B5-B25D-C6E2A53DBCBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3387F0F-4865-46B5-B25D-C6E2A53DBCBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
